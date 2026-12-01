@@ -1,0 +1,38 @@
+{
+  "$schema": "https://catalog.msh.team/misc/kimi.plugin.schema.json",
+  "name": "discernment-nudge",
+  "version": "0.1.0",
+  "description": "Add a small number of answer-specific reflection questions to consequential advice, analysis, or drafts so users can check facts, assumptions, and missing context.",
+  "keywords": [
+    "critical thinking",
+    "reflection",
+    "decision support",
+    "verification",
+    "AI fluency"
+  ],
+  "author": "Anthropic; Kimi port by WestSen2",
+  "license": "Apache-2.0",
+  "skillInstructions": "",
+  "interface": {
+    "displayName": "Discernment Nudge",
+    "shortDescription": "Prompt thoughtful scrutiny of consequential AI answers",
+    "longDescription": "Offer answer-specific reflection questions after substantive, actionable answers when they can help the user verify facts, question reasoning, or notice missing context. Apply the upstream exclusions, avoid noise, and respect the host product's response rules.",
+    "developerName": "Anthropic; Kimi port by WestSen2",
+    "websiteURL": "https://github.com/anthropics/skills/tree/main/skills/discernment-nudge",
+    "iconUrl": "",
+    "category": "PRODUCTIVITY",
+    "defaultLocale": "en-US",
+    "locales": "./locales/",
+    "tryPrompts": [
+      "Review this recommendation and add a concise discernment nudge if it would help my decision.",
+      "Help me scrutinize the assumptions and missing context in this actionable analysis."
+    ],
+    "skillOverrides": {
+      "discernment-nudge": {
+        "displayName": "Discernment Nudge",
+        "description": "Prompt thoughtful scrutiny of consequential AI answers"
+      }
+    }
+  },
+  "skills": "./skills/"
+}

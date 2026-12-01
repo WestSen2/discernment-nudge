@@ -1,0 +1,16 @@
+{
+  "displayName": "审慎追问",
+  "shortDescription": "促使用户审慎核查重要的 AI 回答",
+  "longDescription": "在具有实质内容且可指导行动的回答之后，提供与回答具体内容相关的反思问题，帮助用户核查事实、质疑推理或发现缺失的上下文。遵循上游排除规则，避免干扰，并服从宿主产品的回复规则。",
+  "developerName": "Anthropic；Kimi 移植：WestSen2",
+  "tryPrompts": [
+    "检查这项建议，并在有助于我决策时添加简明的审慎追问。",
+    "帮我审视这项可执行分析中的假设和缺失上下文。"
+  ],
+  "skillOverrides": {
+    "discernment-nudge": {
+      "displayName": "审慎追问",
+      "description": "促使用户审慎核查重要的 AI 回答"
+    }
+  }
+}
